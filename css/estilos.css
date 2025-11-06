@@ -1,0 +1,166 @@
+/* Variables globales */
+:root {
+    --primary-color: #850000;
+    --secondary-color: #a24b6f;
+    --accent-color: #e54646;
+    --text-color: #333;
+    --light-gray: #f5f5f5;
+    --box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    --hover-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    --transition: all 0.3s ease;
+}
+
+/* Estilos generales */
+body {
+    font-family: 'Arial', sans-serif;
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+.contenedor {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Navbar personalizado */
+.bg-custom {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+}
+
+.navbar-brand i {
+    margin-right: 8px;
+}
+
+/* Tarjetas de productos */
+.card-producto {
+    transition: var(--transition);
+    box-shadow: var(--box-shadow);
+    border: none;
+    margin-bottom: 20px;
+}
+
+.card-producto:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--hover-shadow);
+}
+
+.producto-imagen {
+    height: 250px;
+    object-fit: cover;
+}
+
+/* Formularios */
+.form-control {
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    padding: 8px 12px;
+}
+
+.form-control:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+}
+
+/* Botones */
+.btn-custom {
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    transition: var(--transition);
+}
+
+.btn-custom:hover {
+    background: var(--secondary-color);
+    transform: translateY(-2px);
+}
+
+/* Tabla del carrito */
+.tabla-carrito {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+.tabla-carrito th,
+.tabla-carrito td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.tabla-carrito th {
+    background-color: var(--light-gray);
+    font-weight: bold;
+}
+
+/* Detalle de producto */
+.detalle-producto {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: var(--box-shadow);
+}
+
+.detalle-producto img {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.info-producto {
+    padding: 20px;
+}
+
+/* Mensajes de alerta */
+.mensaje {
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 5px;
+    background-color: #d4edda;
+    border-color: #c3e6cb;
+    color: #155724;
+}
+
+.mensaje.error {
+    background-color: #f8d7da;
+    border-color: #f5c6cb;
+    color: #721c24;
+}
+
+/* Footer */
+footer {
+    background: linear-gradient(135deg, var(--danger-color) 0%, var(--sucess-color) 100%);
+    color: white;
+    padding: 40px 0;
+    margin-top: 50px;
+}
+
+.social-icons a {
+    margin-right: 15px;
+    font-size: 1.5em;
+    transition: var(--transition);
+}
+
+.social-icons a:hover {
+    opacity: 0.8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .detalle-producto {
+        grid-template-columns: 1fr;
+    }
+    
+    .contenedor {
+        height: 700px;
+        padding: 10px;
+        overflow-x: auto;
+    }
+}
